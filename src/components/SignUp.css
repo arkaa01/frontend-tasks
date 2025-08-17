@@ -1,0 +1,39 @@
+.signup-form {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #646cff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.signup-form h2 {
+  text-align: center;
+}
+
+.signup-form input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #646cff;
+  font-size: 1rem;
+}
+
+.signup-form button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #646cff;
+  background-color: #646cff;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.signup-form button:hover {
+  background-color: #ffffff;
+  color: #646cff;
+}
